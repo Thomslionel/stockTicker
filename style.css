@@ -1,0 +1,28 @@
+body{
+    background-color: black;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.ticker{
+    /* padding: auto;
+    margin: auto; */
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    padding-left: 30px;
+    padding-top: 10px;
+    box-shadow: 5px 5px 5px 0px rgba(255, 255, 255, 0.75);
+}
+
+p{
+    /* padding: 10px; */
+ 
+    font-weight: bold;
+
+}
